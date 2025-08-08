@@ -1,0 +1,85 @@
+<section>
+	<div class="info">
+		<img
+			class="photo"
+			src="/src/assets/FOTO-BORJA-CUAD.webp"
+			alt="This is me"
+		/>
+		<div class="data">
+			<div class="title">
+				<h1>Borja Rodrigo</h1>
+				<h3>Frontend Developer</h3>
+			</div>
+			<div class="social">
+				<a
+					href="https://github.com/zordycor"
+					target="_blank"
+					rel="noopener noreferrer"
+					class="link-style"
+				>
+					GITHUB
+				</a>
+				<a
+					href="https://www.linkedin.com/in/borja-rodrigo-marti-39a3886a/"
+					target="_blank"
+					rel="noopener noreferrer"
+					class="link-style"
+				>
+					LINKEDIN
+				</a>
+			</div>
+			<a
+				class="link-style"
+				href="CV-Borja-Rodrigo.pdf"
+				download="CV Borja"
+			>
+				&#128196; Click here to download my CV
+			</a>
+		</div>
+		<hr />
+	</div>
+</section>
+
+<style>
+.photo {
+	border-radius: 50%;
+	max-width: 200px;
+	margin: 0;
+
+	@media (min-width: 1024px) {
+		margin: 0 30px 30px 0;
+	}
+}
+
+.social {
+	margin-bottom: 20px;
+}
+
+hr {
+	width: 50px;
+    margin: 50px 0;
+}
+
+.link-style {
+	position: relative;
+	margin-right: 10px;
+	text-decoration: none;
+	color: white;
+
+	&:before {
+		bottom: -2px;
+		height: 1px;
+		left: 50%;
+		position: absolute;
+		background: #FFF;
+		width: 0;
+		content: '';
+		transform: translateX(-50%);
+		transition: width .4s cubic-bezier(.08,1.48,.69,1.14);
+	}
+
+	&:hover:before {
+		width: 100%;
+	}
+}
+</style>
